@@ -1,0 +1,35 @@
+# --- Terraform ---
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+
+# --- AWS & Local Secrets ---
+.aws/
+.env
+secret.tfvars
+
+# --- OS & IDE ---
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.log
+
+# --- Python (Lambda) ---
+__pycache__/
+*.py[cod]
+.venv/
+
+# --- Lab Specific ---
+**/lambda/dist/*.zip
+monitoring/grafana/data/
+monitoring/prometheus/data/
+
+# --- Terraform Locks ---
+# El lock file es opcional, pero en labs es mejor no subirlo si cambia seguido
+.terraform.lock.hcl
